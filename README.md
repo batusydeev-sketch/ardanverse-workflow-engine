@@ -53,8 +53,8 @@ The ledger reserves estimated costs; it does not connect to billing APIs or guar
 
 The queue logic originates in the ArdanVerse project; this standalone version adds configurable stages, a local demonstration and isolated tests. No private media, narrator assets, credentials, production archives, or commercial rendering code are included.
 
-Planned maintenance: improve documentation, address reproducible bugs, and evaluate lease renewal and configuration consistency. Contributions and issue reports can be considered after the repository is made public and a license is selected. No external adoption is claimed.
+Planned maintenance: improve documentation, address reproducible bugs, and evaluate lease renewal and configuration consistency. Reproducible bug reports, documentation fixes and focused improvements are welcome once the repository is public. No external adoption is claimed.
 
 ## License
 
-Private review build. A license must be selected by the project owner before public release; no open-source license is granted by this draft.
+This standalone repository is licensed under the [MIT License](LICENSE). The license does not apply to the separate private ArdanVerse production engine or its assets.
